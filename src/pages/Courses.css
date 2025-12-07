@@ -1,0 +1,265 @@
+/* --- Global Courses Page Container --- */
+.courses-page-container {
+  padding-top: 58px; /* Offset for sticky header */
+  overflow-x: hidden; 
+}
+
+/* ------------------------------------------------------------------ */
+/* --- Course Hero Section --- */
+.courses-hero {
+  padding: 100px 20px; 
+  background-color: #f0f8ff; /* Very Light/Sky Blue background */
+  text-align: center;
+}
+
+.courses-title {
+  font-size: 52px; 
+  font-weight: 800; 
+  color: #1c3d7f; /* Deep Blue Heading for contrast */
+  margin-bottom: 20px;
+}
+
+.courses-subtitle {
+  font-size: 20px; 
+  color: #6c757d; /* Medium Gray text */
+  margin-bottom: 50px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Search Bar Mockup */
+.search-bar-mock {
+  display: flex;
+  justify-content: center;
+  max-width: 650px; 
+  margin: 0 auto;
+  border: 2px solid #b3e5fc; /* Light Sky Blue border */
+  border-radius: 12px; 
+  overflow: hidden;
+  background-color: white; /* Glossy White base */
+  /* GLOSSY EFFECT: Strong shadow */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+}
+
+.search-bar-mock input {
+  flex-grow: 1;
+  padding: 18px 20px; 
+  border: none;
+  font-size: 17px;
+  outline: none;
+  color: #343a40; /* Dark Gray input text */
+}
+
+.search-bar-mock button {
+  background-color: #89CFF0; /* Primary Sky Blue accent */
+  color: #1c3d7f; /* Deep Blue text for visibility */
+  padding: 18px 30px; 
+  border: none;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.search-bar-mock button:hover {
+  background-color: #4fc3f7; /* Slightly darker Sky Blue on hover */
+  color: white;
+}
+
+/* ------------------------------------------------------------------ */
+/* --- Featured Courses Grid & Layout Update --- */
+
+.featured-courses-grid {
+  padding: 100px 20px; 
+  text-align: center;
+  background-color: white; /* White background */
+}
+
+.featured-courses-grid h2 {
+  font-size: 40px; 
+  font-weight: 700;
+  margin-bottom: 60px; 
+  color: #343a40; /* Dark Gray heading */
+}
+
+.course-cards-container {
+  display: flex;
+  flex-wrap: wrap; 
+  justify-content: center; 
+  gap: 30px; 
+  max-width: 1400px; 
+  margin: 0 auto;
+}
+
+/* --- THE GLOSSY COURSE CARD STYLE --- */
+.course-card {
+  flex: 0 0 calc(25% - 22.5px); 
+  min-width: 280px; 
+
+  background: white; /* Glossy White */
+  border: 1px solid #e9ecef; /* Very Light Gray border */
+  border-radius: 15px; 
+  overflow: hidden; 
+  
+  text-align: left;
+  /* GLOSSY EFFECT: Prominent lift shadow */
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1); 
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.course-card:hover {
+  transform: translateY(-8px); 
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2); /* Stronger shadow on hover */
+}
+
+/* Card Image Placeholder */
+.card-image-placeholder {
+  height: 180px; 
+  background-color: #f0f8ff; /* Lightest Sky Blue for separation */
+  margin-bottom: 0; 
+  /* ... rest of existing styles remain ... */
+}
+
+/* Content Area wrapper for text padding */
+.card-content-area {
+    padding: 25px; 
+}
+
+.card-title {
+  font-size: 20px; 
+  font-weight: 700;
+  margin-bottom: 10px;
+  color: #343a40; /* Dark Gray title */
+}
+
+.card-description {
+  font-size: 15px;
+  color: #868e96; /* Medium-light Gray description */
+  margin-bottom: 0;
+  min-height: 50px; 
+}
+
+.card-details {
+    padding: 15px 25px 25px 25px; 
+    border-top: 1px solid #e9ecef; /* Light Gray separator */
+    margin-top: 15px; 
+}
+
+.card-details span {
+  background-color: #e0f7fa; /* Very light Sky Blue background */
+  color: #007bff; /* Primary Blue text */
+  padding: 5px 12px; 
+  border-radius: 20px; 
+  font-size: 13px; 
+  font-weight: 600;
+  margin-right: 12px;
+}
+
+.view-course-button {
+  width: 100%;
+  padding: 15px; 
+  background-color: #1c3d7f; /* Deep Blue button */
+  color: white;
+  border: none;
+  border-radius: 0 0 15px 15px; 
+  cursor: pointer;
+  font-weight: 700;
+  text-transform: uppercase;
+  font-size: 15px;
+  letter-spacing: 1px;
+  transition: background-color 0.2s;
+}
+
+.view-course-button:hover {
+  background-color: #2a57aa; /* Slightly lighter deep blue on hover */
+}
+
+/* ------------------------------------------------------------------ */
+/* --- Categories Section --- */
+.course-categories {
+  padding: 80px 20px; 
+  text-align: center;
+  background-color: #f8f9fa; /* Light Gray background */
+}
+
+.course-categories h2 {
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 50px;
+  color: #343a40; /* Dark Gray heading */
+}
+
+.categories-list {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 15px; 
+}
+
+/* --- Category Anchor Tags --- */
+.categories-list a {
+  text-decoration: none;
+  color: #1c3d7f; /* Deep Blue text */
+  border: 2px solid #b3e5fc; /* Light Sky Blue border */
+  background-color: white; /* White background */
+  padding: 10px 20px; 
+  border-radius: 50px; 
+  font-weight: 600;
+  transition: all 0.2s;
+  font-size: 16px;
+}
+
+.categories-list a:hover {
+  background-color: #89CFF0; /* Sky Blue fill on hover */
+  color: white;
+  border-color: #89CFF0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+
+/* ------------------------------------------------------------------ */
+/* --- Responsive Adjustments --- */
+
+@media (max-width: 1200px) {
+  .course-card {
+    flex: 0 0 calc(33.333% - 20px); 
+    min-width: 300px;
+  }
+}
+
+@media (max-width: 900px) {
+  .course-card {
+    flex: 0 0 calc(50% - 15px); 
+    min-width: 350px;
+  }
+  .courses-title {
+    font-size: 40px;
+  }
+}
+
+@media (max-width: 600px) {
+  .course-card {
+    flex: 0 0 100%; 
+    min-width: unset;
+  }
+  .courses-hero, .featured-courses-grid, .course-categories {
+    padding: 60px 15px;
+  }
+  .search-bar-mock {
+    flex-direction: column;
+    border: none;
+    box-shadow: none;
+  }
+  .search-bar-mock input {
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    margin-bottom: 10px;
+  }
+  .search-bar-mock button {
+    border-radius: 8px;
+    padding: 15px;
+  }
+  .course-cards-container {
+      gap: 20px;
+  }
+}

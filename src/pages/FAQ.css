@@ -1,0 +1,106 @@
+/* Page Container */
+.faq-page-container {
+  padding-top: 58px; /* Offset for header */
+  background-color: #fcfcfc;
+}
+
+/* --- Hero Section --- */
+.faq-hero {
+  padding: 80px 40px;
+  background-color: #f0f8ff; 
+  text-align: center;
+  border-bottom: 2px solid #e0e0e0;
+}
+
+.faq-title {
+  font-size: 50px; 
+  font-weight: 800;
+  color: #1a1a1a;
+  margin-bottom: 15px;
+}
+
+.faq-subtitle {
+  font-size: 20px;
+  color: #555;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* --- Accordion Section --- */
+.faq-accordion-section {
+    padding: 60px 40px;
+}
+
+.faq-grid {
+  max-width: 900px; /* Keep FAQ content centered and readable */
+  margin: 0 auto;
+}
+
+.faq-item {
+  margin-bottom: 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 12px;
+  background-color: white;
+  overflow: hidden; /* Hides content outside of visible bounds */
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.04);
+}
+
+.faq-question-button {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 25px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  text-align: left;
+  transition: background-color 0.2s;
+}
+
+.faq-question-button:hover {
+    background-color: #fafafa;
+}
+
+.faq-question-text {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.faq-chevron {
+  color: #555;
+  margin-left: 15px;
+}
+
+/* Answer Content Container */
+.faq-answer-container {
+  overflow: hidden; /* Essential for Framer Motion height animation */
+  /* Remove border/shadow here, let the item container handle it */
+}
+
+.faq-answer-text {
+  padding: 0 25px 25px 25px; /* Matches question padding */
+  font-size: 16px;
+  color: #444;
+  line-height: 1.6;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .faq-hero {
+    padding: 60px 20px;
+  }
+  .faq-title {
+    font-size: 38px;
+  }
+  .faq-accordion-section {
+    padding: 40px 20px;
+  }
+  .faq-question-button {
+    padding: 15px 20px;
+  }
+  .faq-question-text {
+    font-size: 16px;
+  }
+}

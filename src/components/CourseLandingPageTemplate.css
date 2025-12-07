@@ -1,0 +1,240 @@
+/* This is the code for src/components/CourseLandingPageTemplate.css */
+
+/* --- Base Container (No Change) --- */
+.course-page-container {
+  padding-top: 58px; 
+  background-color: #f7f7f7; 
+}
+
+/* --- 1. Course Hero Section --- */
+.course-hero {
+  padding: 100px 40px;
+  background-color: #ffffff; /* White Background (Used if video fails) */
+  color: white; /* **CRITICAL FIX: Set base text color to white for contrast over dark video overlay** */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 40px;
+  position: relative; 
+  overflow: hidden; 
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); 
+}
+
+/* --- Background Video and Overlay Styles (No Change) --- */
+.hero-background-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translate(-50%, -50%);
+    object-fit: cover;
+    z-index: 1; 
+}
+
+.hero-video-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* Keep a dark overlay for contrast IF the video loads */
+    background-color: rgba(0, 0, 0, 0.4); 
+    z-index: 2; 
+}
+
+.hero-content-wrapper {
+    position: relative;
+    z-index: 3; 
+    display: flex; 
+    width: 100%;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+}
+
+/* --- Hero Text and CTA Styling --- */
+
+.hero-text-content {
+  max-width: 600px;
+}
+
+.course-page-title {
+  font-size: 64px;
+  font-weight: 900;
+  line-height: 1.1;
+  margin-bottom: 20px;
+  /* **FIX: White text for contrast over dark video overlay** */
+  color: white; 
+}
+
+.course-page-tagline {
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 30px;
+  /* **FIX: Light gray/silver text for contrast over dark video overlay** */
+  color: #aaaaaa; 
+}
+
+.hero-cta-group {
+  display: flex;
+  gap: 15px;
+}
+
+.template-cta-button {
+  padding: 12px 25px;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 16px;
+  cursor: pointer;
+  border: none;
+  transition: background-color 0.2s, color 0.2s, border-color 0.2s;
+}
+
+.template-cta-button.primary {
+  background-color: #90caf9; 
+  color: black;
+  border: 1px solid #90caf9;
+}
+
+.template-cta-button.secondary {
+  background-color: transparent;
+  /* **FIX: White text for contrast over dark video overlay** */
+  color: white; 
+  /* **FIX: White border for contrast over dark video overlay** */
+  border: 2px solid white; 
+}
+
+.template-cta-button.primary:hover {
+  background-color: #64b5f6;
+  color: white;
+  border-color: #64b5f6;
+}
+
+.template-cta-button.secondary:hover {
+  /* Hover state should contrast well with the overlay */
+  background-color: #90caf9; 
+  color: black;
+  border-color: #90caf9;
+}
+
+/* --- Hero Image/Video Container (Foreground) --- */
+.hero-image-container {
+  width: 350px; 
+  height: 350px;
+  background-color: transparent; 
+  border: none; 
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden; 
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+}
+
+.template-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover; 
+  display: block; 
+  border-radius: 10px;
+}
+
+/* --- 2. Main Content Sections (No Change) --- */
+
+.course-main-content {
+  padding: 60px 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.course-section {
+  margin-bottom: 50px;
+  padding: 30px;
+  background-color: white; 
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.section-heading {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a1a; 
+  margin-bottom: 20px;
+  border-bottom: 2px solid #e0e0e0; 
+  padding-bottom: 10px;
+}
+
+.course-overview p {
+  font-size: 18px;
+  line-height: 1.6;
+  color: #444444; 
+}
+
+.highlights-list {
+  list-style: none;
+  padding-left: 0;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 15px;
+}
+
+.highlights-list li {
+  background-color: #f0f8ff; 
+  padding: 15px;
+  border-radius: 8px;
+  font-weight: 500;
+  color: #1a1a1a;
+  display: flex;
+  align-items: center;
+}
+
+.highlights-list li::before {
+  content: ""; 
+  margin-right: 10px;
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #64b5f6; 
+}
+
+.career-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.career-chip {
+  background-color: #e5e5e5; 
+  color: #1a1a1a; 
+  padding: 8px 15px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+/* Responsive adjustments */
+@media (max-width: 992px) {
+  .course-hero {
+      flex-direction: column;
+      text-align: center;
+  }
+  .hero-text-content {
+      max-width: 100%;
+  }
+  .course-page-title {
+      font-size: 48px;
+  }
+  .hero-image-container {
+      width: 100%;
+      height: 250px;
+  }
+  .hero-cta-group {
+      justify-content: center;
+  }
+  .course-main-content {
+      padding: 40px 20px;
+  }
+}

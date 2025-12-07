@@ -1,0 +1,203 @@
+/* --- Header Container --- */
+.header-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 15px 40px;
+  width: 100%;
+  background-color: #fff;
+  border-bottom: 1px solid #eee;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.05);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-sizing: border-box;
+}
+
+/* --- Logo Section --- */
+.header-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-initials {
+  font-size: 24px;
+  font-weight: 700;
+  color: #000;
+  border: 1px solid #000;
+  padding: 5px 10px;
+  line-height: 1;
+  border-radius: 4px;
+}
+
+.logo-site-name {
+  font-family: monospace;
+  font-size: 14px;
+  color: #000;
+  letter-spacing: 1px;
+}
+
+/* --- Navbar Links Section --- */
+.nav-links-container {
+  flex: 1;
+  text-align: center;
+}
+
+.header-links {
+  display: inline-flex;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  gap: 20px;
+}
+
+.header-link-item {
+  position: relative;
+}
+
+.header-link {
+  text-decoration: none;
+  color: #000;
+  font-size: 14px;
+  font-weight: 500;
+  padding: 5px 0;
+  transition: color 0.3s ease;
+}
+
+.header-link:hover {
+  color: #90caf9;
+}
+
+/* Underline animation */
+.header-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 2px;
+  background: #90caf9;
+  transition: width 0.3s ease;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+
+.header-link:hover::after {
+  width: 100%;
+}
+
+/* --- Dropdown Arrow --- */
+.dropdown-arrow {
+  display: inline-flex;
+  align-items: center;
+  margin-left: 5px;
+  transition: transform 0.2s ease;
+  color: #000;
+}
+
+.dropdown-arrow.open {
+  transform: rotate(180deg);
+}
+
+.dropdown-arrow svg {
+  color: #90caf9;
+}
+
+/* --- Auth Buttons --- */
+.header-auth-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.auth-button {
+  padding: 8px 18px;
+  font-size: 14px;
+  font-weight: 500;
+  cursor: pointer;
+  border: 1px solid #000;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.login-button {
+  background-color: transparent;
+  color: #000;
+}
+
+.login-button:hover {
+  background-color: #90caf9;
+  color: #fff;
+  border-color: #90caf9;
+}
+
+.signup-button {
+  background-color: #90caf9;
+  color: #000;
+  border-color: #90caf9;
+}
+
+.signup-button:hover {
+  background-color: #64b5f6;
+  color: #fff;
+  border-color: #64b5f6;
+}
+
+/* --- Dropdown Menu --- */
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #fff;
+  border: 1px solid #eee;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  display: none;
+  min-width: 160px;
+  border-radius: 6px;
+  z-index: 50;
+}
+
+.dropdown-menu.open {
+  display: block;
+}
+
+.dropdown-menu ul {
+  list-style: none;
+  margin: 0;
+  padding: 8px 0;
+}
+
+.dropdown-menu li {
+  padding: 8px 20px;
+  transition: background 0.2s ease;
+}
+
+.dropdown-menu li:hover {
+  background-color: #f0f8ff; /* light blue background on hover */
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .header-container {
+    flex-wrap: wrap;
+    padding: 10px 20px;
+  }
+
+  .nav-links-container {
+    width: 100%;
+    margin: 10px 0;
+  }
+
+  .header-links {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .header-auth-buttons {
+    width: 100%;
+    justify-content: center;
+    margin-top: 5px;
+  }
+}
+

@@ -1,0 +1,31 @@
+.generic-page-container {
+  min-height: calc(100vh - 58px - 300px); /* Adjust min-height to push footer down */
+  padding: 80px 40px;
+  background-color: white;
+  text-align: center;
+}
+
+.generic-page-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 20px;
+}
+
+.generic-page-content {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 50px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.generic-page-placeholder {
+  padding: 100px 40px;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+  font-size: 20px;
+  color: #888;
+}

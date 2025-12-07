@@ -1,0 +1,121 @@
+/* Contact Page Container */
+.contact-page-container {
+  padding-top: 58px;
+}
+
+/* --- Section 1: Hero --- */
+.contact-hero {
+  padding: 80px 40px;
+  background-color: #fffaf0; /* Light cream background */
+  text-align: center;
+}
+
+.contact-title {
+  font-size: 48px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 15px;
+}
+
+.contact-subtitle {
+  font-size: 18px;
+  color: #444;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* --- Section 2: Contact Details Grid --- */
+.contact-details-grid {
+  padding: 80px 40px;
+  display: grid;
+  grid-template-columns: 1fr 1.5fr; /* Info column is smaller than form */
+  gap: 60px;
+  max-width: 1200px;
+  margin: 0 auto;
+  align-items: start;
+}
+
+/* Contact Info Column */
+.contact-info h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+}
+
+.info-item {
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #eee;
+}
+
+.info-item h4 {
+    font-size: 20px;
+    font-weight: 600;
+    margin-bottom: 5px;
+    color: black;
+}
+
+.contact-info a {
+    color: #007bff; /* Standard link blue */
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.contact-info a:hover {
+    text-decoration: underline;
+}
+
+/* Contact Form Column */
+.contact-form-container h2 {
+    font-size: 32px;
+    font-weight: 700;
+    margin-bottom: 30px;
+    color: #1a1a1a;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  padding: 30px;
+  background: #f7f7f7;
+  border-radius: 8px;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 16px;
+  width: 100%;
+}
+
+.contact-form textarea {
+  resize: vertical;
+}
+
+.submit-button {
+  padding: 15px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.submit-button:hover {
+  background-color: #333;
+}
+
+/* Responsive adjustments */
+@media (max-width: 800px) {
+  .contact-details-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+}

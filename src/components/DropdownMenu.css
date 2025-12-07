@@ -1,0 +1,40 @@
+/* Dropdown Menu Container */
+.dropdown-menu-container {
+  position: absolute; /* Crucial for positioning relative to the parent link */
+  top: 100%; /* Position right below the link */
+  left: 50%; /* Center relative to the link */
+  transform: translateX(-50%); /* Pull it back by half its width to truly center */
+  
+  /* Styling for the box */
+  background-color: white; 
+  min-width: 200px;
+  padding: 10px 0;
+  border-radius: 6px;
+  border: 1px solid #e0e0e0; /* Light gray border */
+  
+  /* Glossy Effect: Subtle shadow */
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.15); 
+  z-index: 101; /* Must be higher than the header z-index (100) */
+}
+
+.dropdown-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.dropdown-item-link {
+  display: block;
+  text-decoration: none;
+  color: #333;
+  padding: 10px 20px;
+  font-size: 14px;
+  font-weight: 400;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Hover effect uses the light blue theme */
+.dropdown-item-link:hover {
+  background-color: #f0f8ff; /* Very light blue background */
+  color: #64b5f6; /* Light blue text */
+}

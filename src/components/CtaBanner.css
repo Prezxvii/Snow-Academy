@@ -1,0 +1,52 @@
+/* Section Container: Full width, blue background */
+.cta-banner-section {
+  padding: 80px 40px;
+  background-color: #90caf9; /* Light blue accent color */
+  text-align: center;
+  color: white; /* Default text color for the section */
+}
+
+.cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+/* Headline Styling */
+.cta-headline {
+  font-size: 44px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 15px;
+  line-height: 1.2;
+}
+
+/* Subtext Styling */
+.cta-subtext {
+  font-size: 18px;
+  font-weight: 400;
+  color: #fff;
+  opacity: 0.9;
+  margin-bottom: 30px;
+}
+
+/* Primary CTA Button (Overridden to be high-contrast white/black) */
+.primary-cta-banner {
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+    border: none;
+    border-radius: 4px;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    letter-spacing: 0.5px;
+
+    /* High Contrast Styling */
+    background-color: white; 
+    color: black; 
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2); 
+}
+
+.primary-cta-banner:hover {
+    background-color: #f0f0f0; /* Slightly off-white on hover */
+    transform: translateY(-2px); /* Subtle lift effect */
+}

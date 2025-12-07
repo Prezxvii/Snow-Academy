@@ -1,0 +1,81 @@
+/* Section Container */
+.why-choose-us-section {
+  padding: 80px 40px;
+  /* Use a very light gray background to contrast with the white 'How It Works' section */
+  background-color: #f7f7f7; 
+  text-align: center;
+}
+
+/* Section Titles (Shared style with HowItWorks, but defined here for modularity) */
+.section-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.section-subtitle {
+  font-size: 18px;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* Features Layout (Flexbox for 3 columns) */
+.features-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Individual Feature Card */
+.feature-card {
+  flex: 1; 
+  padding: 30px;
+  text-align: center;
+  /* Give the card a white background and subtle shadow for contrast */
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-5px); /* Lift card on hover */
+}
+
+/* Icon Styling */
+.feature-icon-wrapper {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+  border-radius: 50%; 
+  
+  /* Use the light blue accent color */
+  background-color: #90caf9; /* Light blue background */
+  color: white; /* White icon color */
+}
+
+.feature-icon-wrapper svg {
+  width: 30px;
+  height: 30px;
+  stroke-width: 2.5;
+}
+
+/* Feature Content */
+.feature-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: black;
+  margin-bottom: 10px;
+}
+
+.feature-description {
+  font-size: 16px;
+  color: #444;
+  line-height: 1.5;
+} 

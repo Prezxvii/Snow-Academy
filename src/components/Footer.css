@@ -1,0 +1,106 @@
+/* Footer Section Container */
+.footer-section {
+  padding: 60px 40px;
+  /* White background */
+  background-color: white; 
+  /* Black text for the section */
+  color: black; 
+  border-top: 1px solid #eee; /* Add a subtle divider */
+}
+
+/* Flexbox container for columns */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 40px;
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: left;
+}
+
+/* Styling for columns */
+.footer-column {
+  flex: 1; 
+  min-width: 150px; 
+}
+
+/* Brand/Mission Column */
+.footer-brand {
+  flex: 1.5; 
+}
+
+/* Logo Styling (Adjusted for white background) */
+.footer-logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+.footer-brand .logo-initials {
+  font-size: 24px;
+  font-weight: 700;
+  /* Black text */
+  color: black; 
+  /* Black border */
+  border: 1px solid black; 
+  padding: 5px 10px;
+  line-height: 1;
+}
+
+.footer-brand .logo-site-name {
+  font-family: monospace; 
+  font-size: 14px;
+  /* Black text */
+  color: black;
+  letter-spacing: 1px;
+}
+
+.footer-mission {
+  font-size: 14px;
+  /* Dark gray text for readability */
+  color: #444; 
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.footer-copyright {
+  font-size: 12px;
+  /* Lighter gray for copyright */
+  color: #888;
+}
+
+/* Heading for link columns */
+.footer-heading {
+  font-size: 16px;
+  font-weight: 700;
+  /* Black heading */
+  color: black; 
+  margin-bottom: 20px;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+}
+
+/* Link List Styling */
+.footer-links-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-links-list li {
+  margin-bottom: 10px;
+}
+
+.footer-link {
+  text-decoration: none;
+  font-size: 14px;
+  /* FINAL CHANGE: Light blue links */
+  color: #90caf9; 
+  transition: color 0.3s ease;
+}
+
+.footer-link:hover {
+  /* FINAL CHANGE: Slightly darker blue on hover for contrast */
+  color: #64b5f6; 
+}
